@@ -30,8 +30,9 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files (never committed)
 .env*
+!.env.example
 
 # vercel
 .vercel
@@ -39,12 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-
-# keep the example env template tracked
-!.env.example
-
-# production-local env (used by Docker, not committed with secrets)
-!.env.production-local
 
 # pnpm artifacts (npm is the package manager)
 pnpm-lock.yaml
